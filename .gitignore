@@ -1,0 +1,8 @@
+build/
+llvm-project/
+*.o
+*.obj
+*.so
+*.a
+*.pyc
+.DS_Store
