@@ -1,0 +1,2 @@
+add_library(SimplifyMulByOne STATIC MulOptPass.cpp)
+target_link_libraries(SimplifyMulByOne PRIVATE MLIRIR MLIRPass MLIRTransforms)
